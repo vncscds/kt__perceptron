@@ -32,6 +32,6 @@ data class Perceptron(val inputs: Int) {
       this.weights[idx] += error * lr * inputs[idx];
     }
 
-    this.bias += error * lr
+    this.bias += error * lr;
   }
 }
